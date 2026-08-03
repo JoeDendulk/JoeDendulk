@@ -67,5 +67,5 @@ Currently working to become a Security Operations Center (SOC) Analyst by combin
 ### Languages
 <div>
 <img src="https://img.shields.io/badge/-PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" />
-<img src="https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+<img src="https://img.shields.io/badge/-Bash-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 </div>
