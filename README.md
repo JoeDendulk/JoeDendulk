@@ -1,8 +1,10 @@
 <h1>Hello, I'm Joe. <br/><a href="https://www.linkedin.com/in/joedendulk/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-## Objective
+## About Me
 
-After over a decade in computer support roles, I was exposed to the world of cybersecurity, and I am now looking to transition into the field while I complete my Bachelor of Science, Cybersecurity and Information Assurance degree at WGU.
+I'm an IT Support Technician with over 10 years of experience supporting Windows environments, networking, and enterprise IT systems. I'm currently transitioning into cybersecurity while completing my Bachelor of Science in Cybersecurity and Information Assurance at Western Governors University.
+
+My goal is to become a Security Operations Center (SOC) Analyst by combining my professional IT experience with hands-on cybersecurity labs focused on security monitoring, detection engineering, and incident investigation.
 
 <h2>Cybersecurity Projects</h2>
 
