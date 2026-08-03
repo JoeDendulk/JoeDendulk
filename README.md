@@ -6,8 +6,8 @@ I'm an IT Support Technician with over 10 years of experience supporting Windows
 
 Currently working to become a Security Operations Center (SOC) Analyst by combining my professional IT experience with hands-on cybersecurity labs and independent study focused on security monitoring, detection engineering, and incident investigation.
 
-<h2>Featured Projects</h2>
-
+- <b>Splunk SOC lab (In progress):</b>
+  - [WIP](WIP)
 - <b>Security Auditing & Compliance:</b>
   - [Perform System Configuration Gap Analysis](https://github.com/JoeDendulk/GapAnalysisLab)
 - <b>Security Hardening:</b>
