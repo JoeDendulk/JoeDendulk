@@ -6,6 +6,8 @@ I'm an IT Support Technician with over 10 years of experience supporting Windows
 
 Currently working to become a Security Operations Center (SOC) Analyst by combining my professional IT experience with hands-on cybersecurity labs and independent study focused on security monitoring, detection engineering, and incident investigation.
 
+- <b>SOC Threat Hunting & Incident Response:</b>
+  - [Operation Tobacco Road 2026](https://github.com/JoeDendulk/OperationTobaccoRoad2026)
 - <b>Splunk SOC lab (In progress):</b>
   - [WIP](WIP)
 - <b>Security Auditing & Compliance:</b>
