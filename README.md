@@ -60,6 +60,7 @@ Currently working to become a Security Operations Center (SOC) Analyst by combin
 ### SIEM
 <div>
     <img src="https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=Splunk&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Security%20Onion-000000?&style=for-the-badge&logo=SecurityOnion&logoColor=white" />
 </div>
 
 ### EDR
