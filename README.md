@@ -41,6 +41,9 @@ Currently working to become a Security Operations Center (SOC) Analyst by combin
 | Security Controls                             |Configuring Examples of Security Control Types|
 | Network Enumeration                           |Finding Open Service Ports|
 | Linux                                         |Finding Open Service Ports|
+| Security Onion                                |Operation Tobacco Road 2026|
+| SOC Team Building                             |Operation Tobacco Road 2026|
+| Incident Management                           |Operation Tobacco Road 2026|
 
 ## Tools
 
